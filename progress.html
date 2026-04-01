@@ -1,0 +1,36 @@
+<div style="width: 400px; margin: 20px;">
+    <!-- Progress Label -->
+    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+        <span style="font-family: sans-serif; font-size: 14px;">Download Progress</span>
+        <span style="font-family: monospace; font-weight: bold;">75%</span>
+    </div>
+    
+    <!-- Progress Bar Container -->
+    <div style="
+        width: 100%;
+        height: 24px;
+        background: #e0e0e0;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+    ">
+        <!-- Progress Fill -->
+        <div style="
+            width: 75%;
+            height: 100%;
+            background: linear-gradient(90deg, #00b09b, #96c93d);
+            border-radius: 12px;
+            position: relative;
+            animation: progressPulse 1.5s ease-in-out infinite;
+        "></div>
+    </div>
+    
+    <!-- Animation Keyframes (must be in style tag) -->
+    <style>
+        @keyframes progressPulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+    </style>
+</div>

@@ -1,0 +1,38 @@
+<html>
+<head>
+<style>
+        div p {
+color: blue;
+            margin-left: 20px;
+        }
+
+article .content {
+            background-color: #f0f0f0;
+            padding: 10px;
+        }
+
+        ul li a {
+            text-decoration: none;
+color: green;
+        }
+</style>
+</head>
+<body>
+<div>
+<p>This paragraph is blue (inside div).</p>
+<section>
+<p>This is also blue (descendant of div).</p>
+</section>
+</div>
+<p>This paragraph is NOT blue (outside div).</p>
+
+<article>
+<div class="content">This has background color</div>
+</article>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+</ul>
+</body>
+</html>
