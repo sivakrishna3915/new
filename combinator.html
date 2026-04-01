@@ -1,0 +1,102 @@
+<html>
+    <head>
+        <style>
+            div p {
+                color: blue;
+                margin-left: 20px;
+            }
+            article .content {
+                background-color: blueviolet;
+                padding: 10px;
+            }
+            ul li a {
+                text-decoration: double;
+                color: green;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <p>This paragraph is blue(inside div).</p>
+            <section>
+                <p>This is also blue (descendant of div).</p>
+            </section>
+        </div>
+        <p>This paragraph is not blue (outside div).</p>
+        <article>
+            <div class="content">THis has background color</div>
+        </article>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </body>
+</html>
+<html>
+    <head>
+        <style>
+            div > p {
+                color: red;
+                font-weight: bold;
+            }
+            ul > li {
+                list-style-type: square;
+            }
+            .container > .box {
+                border: 2px solid black;
+                margin: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <p> This is red (direct child of div).</p>
+            <section>
+                <p>This is not red (not direct child).</p>
+            </section>
+        </div>
+        <ul>
+            <li>Direct child item</li>
+            <li>Another direct child</li>
+        </ul>
+        <div class="container">
+<div class="box">direct child box</div>
+        
+        <div>
+            <div class="box">Not direct child box</div>
+            </div>
+        </div>
+    </body>
+</html>
+<html>
+    <head>
+        <style>
+            h1 + p {
+                font-style: italic;
+                color: purple;
+            }
+            .warning + .info {
+                background-color: pink;
+            }
+            h2 + * {
+                border-top: 1px solid #ccc;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Main title</h1>
+        <p>This paragraph is italic and purple (adjacent to h1).</p>
+        <p>This paragraph is normal.</p>
+        <div class="warning">Warning message</div>
+        <div class="info">This has light blue background</div>
+        <h2>Section title</h2>
+        <div>This has a top border (adjacent sibling).</div>
+    </body>
+</html>
+<html>
+    <head>
+        <style>
+            h1 
+        </style>
+    </head>
+</html>
